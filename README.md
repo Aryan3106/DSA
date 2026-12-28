@@ -14,6 +14,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Aryan3106/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Aryan3106/DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Aryan3106/DSA/tree/master/1140-stone-game-ii) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Aryan3106/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1406-stone-game-iii](https://github.com/Aryan3106/DSA/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Aryan3106/DSA/tree/master/1510-stone-game-iv) |
 | [1903-largest-odd-number-in-string](https://github.com/Aryan3106/DSA/tree/master/1903-largest-odd-number-in-string) |
@@ -393,4 +394,8 @@
 |  |
 | ------- |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Aryan3106/DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
+## Linked List
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Aryan3106/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
